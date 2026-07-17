@@ -1,0 +1,10 @@
+chaana_dal
+chole
+harbara
+masur_dal
+matki
+moong
+peanut
+rice
+tur_dal
+wheat

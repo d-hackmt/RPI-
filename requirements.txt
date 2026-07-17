@@ -1,0 +1,16 @@
+# Core requirements for STAGE1_image_test.py
+# Your models are .keras files saved from a Keras 3 / TensorFlow 2.16+
+# environment (the notebook uses load_model(..., safe_mode=False), which
+# only exists in Keras 3). Older TensorFlow will fail to load them.
+numpy
+opencv-python-headless
+tensorflow>=2.16
+
+# --- Optional: only needed if you use other model formats ---
+# .pth / .pt (PyTorch) models:
+# torch
+# efficientnet_pytorch
+#
+# .tflite models (lighter alternative to full tensorflow on RPi,
+# but only needed if you're NOT also using .keras models):
+# tflite-runtime

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Model files - large binaries, don't belong in git
+*.keras
+*.h5
+*.pth
+*.pt
+*.tflite
+
+# Scratch/debug output
+nb_dump.txt
+something.txt
+
+# OS
+.DS_Store
+Thumbs.db
